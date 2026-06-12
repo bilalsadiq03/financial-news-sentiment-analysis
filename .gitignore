@@ -1,0 +1,70 @@
+# ==============================================================================
+# Git Ignore Configuration - FinSent ABSA Research Suite
+# ==============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.pydevproject
+.settings/
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Project Specific Patterns ---
+# Ignore all trained model checkpoints (*.pt, *.pth, *.ckpt)
+/checkpoints/*
+!/checkpoints/.gitkeep
+
+# Ignore all generated CSV/JSON datasets (but preserve raw files if needed)
+/data/*
+!/data/.gitkeep
+
+# Ignore all logs, confusion matrices, and text reports generated during runs
+/logs/*
+!/logs/.gitkeep
